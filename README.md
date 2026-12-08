@@ -1,8 +1,11 @@
 # numba2tilelang
 
+> **维护入口已迁移到 [tilelang-riscv/components/numba2tilelang](https://github.com/z1shuu/tilelang-riscv/tree/main/components/numba2tilelang)。**
+> 请在总仓提交新的 issue、PR 和代码变更。本仓库保留旧版本、原提交历史与本地运行方式；未删除或归档。以下说明对应迁移前快照。
+
 Numba CUDA Python → TileLang 源码转换器，研究原型，支持范围由入口、模式、dtype 和布局共同限定。
 
-**[总项目：tilelang-riscv](https://github.com/zishu0131-png/tilelang-riscv) · [下游项目：tilelang2rvv](https://github.com/zishu0131-png/tilelang2rvv)**
+**[总项目：tilelang-riscv](https://github.com/z1shuu/tilelang-riscv) · [下游项目：tilelang2rvv](https://github.com/z1shuu/tilelang2rvv)**
 
 ## 在整体中的位置
 
